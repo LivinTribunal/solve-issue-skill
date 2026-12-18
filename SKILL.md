@@ -177,15 +177,20 @@ it under "Open question" at the end.
 
 ## 6. Write the answer
 
-Write plainly: no preamble, no restating the question, concrete `file:line`,
-short sentences, no hype words. If pr-review-skills is installed, its
+Write plainly: verdict on the first line, the one thing waiting on the user on
+the last, no preamble, no restating the question, concrete `file:line`, short
+sentences, no hype words. If pr-review-skills is installed, its
 `pr-check/WRITING.md` has the full rules. Output exactly this shape:
 
 ```
 **Verdict: <stale | false positive | worth pursuing | real but not worth it |
-can't tell from the code | partly>.** <one sentence why>
+can't tell from the code | partly>.** <one sentence why; also name any new
+bug found>
 - <claim>: <holds / fixed / never true>, `file:line`
-- ...
+- ... (at most 5; group the rest in one line)
+
+**Also found:** <optional: a bug the issue didn't claim, `file:line`, with its
+caveat next to it>
 
 **Root cause:** <one sentence, `file:line`; agree or not with the reporter's>
 
@@ -198,7 +203,13 @@ mirrors>
 **Scalable and future-proof?** <Yes / Just a good fix / No>, <1-2 sentences
 drawn from the checklist answers>
 
-**Open question:** <optional, one question with its options>
+**Open question:** <optional, only if it blocks "go"; otherwise state the
+default you will use>
+
+Separately: <optional, one line: process notes>
+
+<last line: the one thing waiting on the user. Worth pursuing: "Say go to
+<what go does>." Stale / false positive / not worth it: the close offer.>
 ```
 
 Edge cases, existing-row cleanup, out of scope and size warnings go in as one
