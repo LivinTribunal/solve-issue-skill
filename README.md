@@ -107,6 +107,8 @@ update; the fix only prevents new ones.
 
 Scalable and future-proof? Yes: one shared step covers every payment method,
 including the next one, and a test per method keeps it fixed.
+
+Say go to fix it in a new branch, open the PR and run which-review on it.
 ```
 
 ```
